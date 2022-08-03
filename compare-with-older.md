@@ -8,7 +8,7 @@
 |Item|Microcloudchip|Microcloudchip-NATURAL|CloudModular|
 |---|---|---|---|
 |Generation|1.0|1.5|2.0|
-|Release Date|2020.12|2021.09|2022.08(Expected)|
+|Release Date|2020.12|2021.09|2022.08|
 |Backend Framework|DJango(Pure)|DJango(DRF)|FastAPI|
 |Frontend(Web) Framework|JQuery|React/Redux|React/Redux|
 |Frontend(Android) Framework|X|X|_Dart/Flutter_|
@@ -16,8 +16,8 @@
 |User Auth|Session|JWT|JWT|
 |Password Security|X|X|_bycrpt_|
 |테스트 전략|X|TDD(With using JSON)|TDD|
-|Code Coverage|X|![](https://codecov.io/gh/SweetCase-Cobalto/microcloudchip-natural/branch/master/graph/badge.svg?token=F1Vw1qOmiu")|94%(Without using codecov)|
-|RestFUL|X|O|O|
+|Code Coverage|X|![](https://codecov.io/gh/SweetCase-Cobalto/microcloudchip-natural/branch/master/graph/badge.svg?token=F1Vw1qOmiu")|[![codecov](https://codecov.io/gh/SweetCase-Cobalto/cloudmodular/branch/main/graph/badge.svg?token=D7L8SNPUKF)](https://codecov.io/gh/SweetCase-Cobalto/cloudmodular)|
+|RESTful|X|O|O|
 |External Storage Support|X|O|O|
 
 ### Framework
@@ -33,7 +33,7 @@
 
 ### Frontend(Web)
 
-전 작과 똑같이 ReactJS로 구현됩니다.
+동일하게 ReactJS로 구현됩니다.
 
 Vue.JS 사용도 고려해봤지만, 처음부터 다시 공부를 해야 하기 때문에 기존에 사용하던 ReactJS를 사용하기로 했습니다.
 
@@ -56,3 +56,7 @@ Vue.JS 사용도 고려해봤지만, 처음부터 다시 공부를 해야 하기
 ### 테스트 전략
 
 동일하게 TDD를 도입했습니다. 그러나 전작에서는 테스트 케이스를 JSON에다 관리를 했었는데, 코드 컨벤션 이전에 테스트 내용이 가시적이지 않다는 평가를 받아 모든 테스트 정보를 테스트 코드에 작성했습니다.
+
+### 기타 달리진 점
+#### HTTP Error Code
+이전 Microcloudchip-NATURAL에서는 최악의 상황이 아닌 이상 ```200```을 호출하고 에러 코드는 따로 [정의했습니다.](https://seokbong60.gitbook.io/microcloudchip-natural/v/v0.1.x/wiki-for-developers/error-code-list) 그러니 이 부분도 RestFUL에 맞지 않다는 지적을 받아, 이번 프로젝트에서는 ``401``, ```400```, ```404```등다양한 HTTP Error Code를 사용합니다.
