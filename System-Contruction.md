@@ -93,5 +93,19 @@ class DataManager(FrontendManager):
 * 서드 파티 또는 리소스 레이어 입니다. FastAPI, SQLAlchemy와 RDB, Storage가 있습니다.
 
 
-## ER
+## ER Model
 ![](https://raw.githubusercontent.com/SweetCase-Cobalto/cloudmodular/main/readme-asset/db.png)
+
+* User
+    * 사용자 정보 입니다.
+    * storageSize는 한 사용자가 사용할 수 있는 최대 용량 입니다.
+        * Recursive한 Directory 용량 측정의 성능 고려로 인해 v0.1.0-alpha 버전 까지는 추가가 안된 기능이나, 조만간 추가될 예정입니다.
+* DataInfo
+    * 생성된 파일 또는 디렉토리에 대한 정보 입니다.
+    * ```is_dir```은 디렉토리 여부 입니다.
+* DataShared
+    * 데이터 공유 관련된 테이블 입니다.
+    * ```is_active```는 공유가 활성화 된 여부를 의미하며 ```true```가 되어도 공유 기간이 지나면 어플리케이션은 ```false```로 인식합니다.
+    * 공유 기간이 지난지 확인하는 방법은 공유가 시작된 날짜인 ```share_started```와 ```.env```에서 생성된 공유 길이를 이용해서 계산합니다.
+* DataTag
+    * 특정 데이터에 대한 태그를 다는 데 사용됩니다. 현재 버전에서는 API만 구현되어 있고 Web Service에서는 지원하지 않지만, 차후에 지원될 예정입니다.

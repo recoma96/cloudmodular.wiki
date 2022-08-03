@@ -1,7 +1,7 @@
 # Pages
 [Home](https://github.com/SweetCase-Cobalto/cloudmodular/wiki#welcome-to-the-cloudmodular-wiki) <br>
 [App Functions](https://github.com/SweetCase-Cobalto/cloudmodular/wiki/Application-Function) <br>
-[Compoare Older](https://github.com/SweetCase-Cobalto/cloudmodular/wiki/compare-with-older) <br>
+[Compare Older](https://github.com/SweetCase-Cobalto/cloudmodular/wiki/compare-with-older) <br>
 
 # Guide
 
