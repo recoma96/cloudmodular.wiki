@@ -1,4 +1,3 @@
-## Footer
 This Project is made in SWEETCASE PRODUCTION
 * Repos
     * [server](https://github.com/SweetCase-Cobalto/cloudmodular)
