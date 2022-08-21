@@ -19,7 +19,7 @@
 |테스트 전략|X|TDD(With using JSON)|TDD|
 |Code Coverage|X|![](https://codecov.io/gh/SweetCase-Cobalto/microcloudchip-natural/branch/master/graph/badge.svg?token=F1Vw1qOmiu")|[![codecov](https://codecov.io/gh/SweetCase-Cobalto/cloudmodular/branch/main/graph/badge.svg?token=D7L8SNPUKF)](https://codecov.io/gh/SweetCase-Cobalto/cloudmodular)|
 |RESTful|X|O|O|
-|External Storage Support|X|O|O|
+|External Storage Support|X|O(선택)|O(필수)|
 
 ### Framework
 
@@ -52,7 +52,11 @@ Vue.JS 사용도 고려해봤지만, 처음부터 다시 공부를 해야 하기
 
 ### Password Security
 
-이번에는 bycrypt로 패스워드를 암호화 하려고 합니다. 정식 버전(v1.0)이 릴리즈 되기 전에 업데이트가 될 예정입니다.
+이번에는 bycrypt로 패스워드를 암호화 해서 보안 기능을 향상시켰습니다.
+
+### External Resource Support
+
+MicrocloudChip-Natural에서는 내/외부 스토리지가 선택이었지만, 이번 Cloudmodular에서는 외부 스토리지를 지원하지 않습니다. 확실한 공간 확보를 위해서 입니다.
 
 ### 테스트 전략
 
