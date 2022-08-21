@@ -11,8 +11,9 @@
 |Release Date|2020.12|2021.09|2022.08|
 |Backend Framework|DJango(Pure)|DJango(DRF)|FastAPI|
 |Frontend(Web) Framework|JQuery|React/Redux|React/Redux|
-|Frontend(Android) Framework|X|X|_Dart/Flutter_|
-|Available Database|SQLite3|SQLite3, MySQL, MariaDB|SQLite3, MySQL, MariaDB, _PostgreSQL_|
+|Mobile Framework|X|X|_Dart/Flutter_|
+|Other Endpoints|X|X|_Linux-CLI(Haskell)_, _Desktop(Javascript/Electron)_|
+|Available Database|SQLite3|SQLite3, MySQL, MariaDB|SQLite3, MySQL, _MariaDB_, _PostgreSQL_|
 |User Auth|Session|JWT|JWT|
 |Password Security|X|X|_bycrpt_|
 |테스트 전략|X|TDD(With using JSON)|TDD|
