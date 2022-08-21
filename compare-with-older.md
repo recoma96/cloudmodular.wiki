@@ -15,7 +15,7 @@
 |Other Endpoints|X|X|_Linux-CLI(Haskell)_, _Desktop(Javascript/Electron)_|
 |Available Database|SQLite3|SQLite3, MySQL, MariaDB|SQLite3, MySQL, _MariaDB_, _PostgreSQL_|
 |User Auth|Session|JWT|JWT|
-|Password Security|X|X|_bycrpt_|
+|Password Security|X|X|bycrpt|
 |테스트 전략|X|TDD(With using JSON)|TDD|
 |Code Coverage|X|![](https://codecov.io/gh/SweetCase-Cobalto/microcloudchip-natural/branch/master/graph/badge.svg?token=F1Vw1qOmiu")|[![codecov](https://codecov.io/gh/SweetCase-Cobalto/cloudmodular/branch/main/graph/badge.svg?token=D7L8SNPUKF)](https://codecov.io/gh/SweetCase-Cobalto/cloudmodular)|
 |RESTful|X|O|O|
