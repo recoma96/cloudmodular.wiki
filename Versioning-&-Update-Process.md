@@ -2,7 +2,7 @@
 
 CloudModular는 버전을 스탠다드하게 Major.Minor.Patch 단위로 책정합니다.
 
-Server와 [Web](https://github.com/SweetCase-Cobalto/cloudmodular) 둘다 동일한 Version으로 진행됩니다.
+Server와 [Web](https://github.com/SweetCase-Cobalto/cloudmodular-web) 둘다 동일한 Version으로 진행됩니다.
 
 * Major: 상당 부분이 바뀔 경우 Major 번호에 카운터가 들어갑니다. 현재 CloudModular의 Major Number는 0으로 아직 정식 버전이 아닌 테스트 버전 입니다. 1버전 릴리즈 날짜를 10월 중으로 잡고 있으며, 1버전 릴리즈 이후 Major 버전이 바뀌는 경우는 거의 없을 것으로 예상 됩니다.
 * Minor: 최소 2가지 이상의 기능의 변경/추가/삭제가 됩니다. 자주 사용되는 API가 추가되며, System Level에서 상당히 큰 변화가 일어나도 카운터가 올라갑니다. 여기까지가 Alpha, Beta를 거친 다음 Release가 됩니다. Minor 업데이트 주가는 1개월 ~ 3개월 사이, 또는 그 이상이 될 수 있습니다.
