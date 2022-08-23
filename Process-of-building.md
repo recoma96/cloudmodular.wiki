@@ -7,7 +7,7 @@
 ReactJS 뿐만 아니라 다른 Frontend Framework를 경험한 사람이라면 Frontend Framework 위에서 구현된 코드들은 HTML/CSS/JS로 Build될 수 있다는 사실을 알고 계실 것입니다. 이 프로젝트에서도 마찬가지로 아래와 같은 명령어로 정적파일을 빌드합니다.
 
 ```ps1
-npm build
+npm run build
 ```
 
 build를 수행한 후 ```build``` 디렉토리가 생성되고 해당 디렉토리로 이동하면 결과물을 볼 수 있습니다.
