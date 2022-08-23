@@ -6,9 +6,10 @@
 # Guide
 ## For User
 * [파일 업로드와 폴더 만들기](https://github.com/SweetCase-Cobalto/cloudmodular/wiki/How-to-create-File-and-Directory)
-* [이름 변경하기](https://github.com/SweetCase-Cobalto/cloudmodular/wiki/How-to-modify-name-of-file-or-directory)
+* [파일/폴더 이름 변경하기](https://github.com/SweetCase-Cobalto/cloudmodular/wiki/How-to-modify-name-of-file-or-directory)
 * [파일/폴더 삭제하기](https://github.com/SweetCase-Cobalto/cloudmodular/wiki/How-to-delete-file-and-directory)
 * [파일/폴더 다운로드하기](https://github.com/SweetCase-Cobalto/cloudmodular/wiki/How-to-download-File-and-Directory)
+* [파일/폴더에 북마크 설정하기.](https://github.com/SweetCase-Cobalto/cloudmodular/wiki/How-to-set-bookmark-to-file-or-directory)
 
 ## For Developer
 * [System Contruction](https://github.com/SweetCase-Cobalto/cloudmodular/wiki/System-Contruction)
