@@ -16,6 +16,7 @@
 * [사용자 설정](https://github.com/SweetCase-Cobalto/cloudmodular/wiki/About-Setting-Page)
 
 ## For Admin
+* [사용자 관리하기](https://github.com/SweetCase-Cobalto/cloudmodular/wiki/Control-Accounts)
 
 ## For Developer
 * [System Contruction](https://github.com/SweetCase-Cobalto/cloudmodular/wiki/System-Contruction)
