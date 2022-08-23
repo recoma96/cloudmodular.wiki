@@ -1,4 +1,4 @@
-# v0.1.0 Release (2022.08.22)
+# v0.1.0 (2022.08.22)
 ## feat
 * [사용자 페이징 기능 삭제](https://github.com/SweetCase-Cobalto/cloudmodular/issues/10)
 * [해당 어플리케이션이 활용할 수 있는 공간 제한](https://github.com/SweetCase-Cobalto/cloudmodular/issues/11)
