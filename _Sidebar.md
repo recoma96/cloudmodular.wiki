@@ -22,6 +22,7 @@
 * [시스템 구성도](https://github.com/SweetCase-Cobalto/cloudmodular/wiki/System-Contruction)
 * [API 명세서](https://atlantic-source-fbe.notion.site/API-Docs-5d2502d7421148a7a9fd12a0f59ac556)
 * [버저닝과 업데이트 프로세스](https://github.com/SweetCase-Cobalto/cloudmodular/wiki/Versioning-&-Update-Process)
+* [Cloudmodular가 하나의 Application(Docker Image)로 빌드되는 과정](https://github.com/SweetCase-Cobalto/cloudmodular/wiki/Process-of-building)
 
 # Release Notes
 * [v0.1](https://github.com/SweetCase-Cobalto/cloudmodular/wiki/Release-v0.1)
