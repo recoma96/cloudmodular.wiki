@@ -56,7 +56,7 @@ Vue.JS 사용도 고려해봤지만, 처음부터 다시 공부를 해야 하기
 
 ### External Resource Support
 
-MicrocloudChip-Natural에서는 내/외부 스토리지가 선택이었지만, 이번 Cloudmodular에서는 외부 스토리지를 지원하지 않습니다. 확실한 공간 확보를 위해서 입니다.
+MicrocloudChip-Natural에서는 내/외부 스토리지가 선택이었지만, 이번 Cloudmodular에서는 내부 스토리지를 지원하지 않습니다. 확실한 공간 확보를 위해서 입니다.
 
 ### 테스트 전략
 
