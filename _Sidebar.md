@@ -19,9 +19,9 @@
 * [사용자 관리하기](https://github.com/SweetCase-Cobalto/cloudmodular/wiki/Control-Accounts)
 
 ## For Developer
-* [System Contruction](https://github.com/SweetCase-Cobalto/cloudmodular/wiki/System-Contruction)
+* [시스템 구성도](https://github.com/SweetCase-Cobalto/cloudmodular/wiki/System-Contruction)
 * [API 명세서](https://atlantic-source-fbe.notion.site/API-Docs-5d2502d7421148a7a9fd12a0f59ac556)
-* [Versioning & Update Process](https://github.com/SweetCase-Cobalto/cloudmodular/wiki/Versioning-&-Update-Process)
+* [버저닝과 업데이트 프로세스](https://github.com/SweetCase-Cobalto/cloudmodular/wiki/Versioning-&-Update-Process)
 
 # Release Notes
 * [v0.1](https://github.com/SweetCase-Cobalto/cloudmodular/wiki/Release-v0.1)
