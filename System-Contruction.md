@@ -99,7 +99,7 @@ class DataManager(FrontendManager):
 * User
     * 사용자 정보 입니다.
     * storageSize는 한 사용자가 사용할 수 있는 최대 용량 입니다.
-        * Recursive한 Directory 용량 측정의 성능 고려로 인해 v0.1.0-alpha 버전 까지는 추가가 안된 기능이나, 조만간 추가될 예정입니다.
+
 * DataInfo
     * 생성된 파일 또는 디렉토리에 대한 정보 입니다.
     * ```is_dir```은 디렉토리 여부 입니다.
