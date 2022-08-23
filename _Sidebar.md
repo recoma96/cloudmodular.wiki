@@ -8,7 +8,7 @@
 [파일 업로드와 폴더 만들기](https://github.com/SweetCase-Cobalto/cloudmodular/wiki/How-to-use---Manage-File-and-Directory---create)
 
 
-## For Developer [Server]
+## For Developer
 [System Contruction](https://github.com/SweetCase-Cobalto/cloudmodular/wiki/System-Contruction) <br>
 [System Architecture (CODENAME: Flanaria)](https://github.com/SweetCase-Cobalto/cloudmodular/wiki/System-Architecture) <br>
 [API 명세서](https://atlantic-source-fbe.notion.site/API-Docs-5d2502d7421148a7a9fd12a0f59ac556)
