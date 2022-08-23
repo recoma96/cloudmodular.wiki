@@ -9,9 +9,9 @@
 
 
 ## For Developer
-[System Contruction](https://github.com/SweetCase-Cobalto/cloudmodular/wiki/System-Contruction) <br>
-[System Architecture (CODENAME: Flanaria)](https://github.com/SweetCase-Cobalto/cloudmodular/wiki/System-Architecture) <br>
-[API 명세서](https://atlantic-source-fbe.notion.site/API-Docs-5d2502d7421148a7a9fd12a0f59ac556)
+* [System Contruction](https://github.com/SweetCase-Cobalto/cloudmodular/wiki/System-Contruction) <br>
+* [System Architecture (CODENAME: Flanaria)](https://github.com/SweetCase-Cobalto/cloudmodular/wiki/System-Architecture) <br>
+* [API 명세서](https://atlantic-source-fbe.notion.site/API-Docs-5d2502d7421148a7a9fd12a0f59ac556)
 
 # Release Notes
 [v0.1](https://github.com/SweetCase-Cobalto/cloudmodular/wiki/Release-v0.1)
