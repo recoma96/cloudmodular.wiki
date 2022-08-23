@@ -13,9 +13,8 @@
 * [파일/폴더에 북마크 설정하기](https://github.com/SweetCase-Cobalto/cloudmodular/wiki/How-to-set-bookmark-to-file-or-directory)
 * [파일/디렉토리 공유 설정하기](https://github.com/SweetCase-Cobalto/cloudmodular/wiki/How-to-set-sharing-to-file-or-directory)
 * [사용자 설정](https://github.com/SweetCase-Cobalto/cloudmodular/wiki/About-Setting-Page)
-* [관리자 설정]()
 
-
+## For Admin
 
 ## For Developer
 * [System Contruction](https://github.com/SweetCase-Cobalto/cloudmodular/wiki/System-Contruction)
