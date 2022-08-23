@@ -6,6 +6,7 @@
 # Guide
 ## For User
 * [파일 업로드와 폴더 만들기](https://github.com/SweetCase-Cobalto/cloudmodular/wiki/How-to-use---Manage-File-and-Directory---create)
+* [이름 변경하기](https://github.com/SweetCase-Cobalto/cloudmodular/wiki/How-to-modify-name-of-file-or-directory)
 
 ## For Developer
 * [System Contruction](https://github.com/SweetCase-Cobalto/cloudmodular/wiki/System-Contruction)
