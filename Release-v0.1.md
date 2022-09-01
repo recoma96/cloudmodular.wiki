@@ -1,3 +1,7 @@
+## v0.1.2 (2022.09.01)
+## feature
+* 파일을 업로드 하는 동안 각 파일들이 성공 또는 실패했는지 확인이 가능하다. ([#web-13](https://github.com/SweetCase-Cobalto/cloudmodular-web/issues/13))
+
 ## v0.1.1 (2022.08.26)
 ### fix
 * origin에서 위반(클라이언트와 서버의 IP 위치가 다른 경우)되는 경우에 대한 공유 URL 복사 버튼이 작동하지 않는 문제 해결 ([#web-10](https://github.com/SweetCase-Cobalto/cloudmodular-web/issues/10))
